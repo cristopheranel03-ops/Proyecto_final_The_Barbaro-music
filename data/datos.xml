@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="datos.xsd">
+
+  <producto id="P001" categoria="Bocinas">
+    <nombre>Bocina Activa BB-15X</nombre>
+    <marca>Barbaro Sound</marca>
+    <precio moneda="DOP">18500.00</precio>
+    <stock>12</stock>
+    <estado>Disponible</estado>
+    <descripcion>Bocina activa de 15" con amplificador clase D integrado, ideal para eventos medianos.</descripcion>
+    <imagen>img/bocina-bb15x.jpg</imagen>
+  </producto>
+
+  <producto id="P002" categoria="Mezcladoras">
+    <nombre>Mezcladora Digital MX-12</nombre>
+    <marca>Soundcraft</marca>
+    <precio moneda="DOP">32900.00</precio>
+    <stock>5</stock>
+    <estado>Disponible</estado>
+    <descripcion>Consola digital de 12 canales con efectos integrados y conectividad USB/Bluetooth.</descripcion>
+    <imagen>img/mezcladora-mx12.jpg</imagen>
+  </producto>
+
+  <producto id="P003" categoria="Microfonos">
+    <nombre>Micrófono Inalámbrico Dual WM-200</nombre>
+    <marca>Shure</marca>
+    <precio moneda="DOP">9800.00</precio>
+    <stock>20</stock>
+    <estado>Disponible</estado>
+    <descripcion>Set de dos micrófonos de mano inalámbricos UHF con receptor de doble canal.</descripcion>
+    <imagen>img/microfono-wm200.jpg</imagen>
+  </producto>
+
+  <producto id="P004" categoria="Amplificadores">
+    <nombre>Amplificador de Potencia AP-4000</nombre>
+    <marca>Crown</marca>
+    <precio moneda="DOP">27500.00</precio>
+    <stock>3</stock>
+    <estado>Últimas unidades</estado>
+    <descripcion>Amplificador de 2 canales, 4000W pico, protección térmica y de sobrecarga.</descripcion>
+    <imagen>img/amplificador-ap4000.jpg</imagen>
+  </producto>
+
+  <producto id="P005" categoria="Subwoofers">
+    <nombre>Subwoofer Pasivo SB-18</nombre>
+    <marca>Barbaro Sound</marca>
+    <precio moneda="DOP">21300.00</precio>
+    <stock>0</stock>
+    <estado>Agotado</estado>
+    <descripcion>Subwoofer de 18" para refuerzo de graves en sistemas de sonido para exteriores.</descripcion>
+    <imagen>img/subwoofer-sb18.jpg</imagen>
+  </producto>
+
+  <producto id="P006" categoria="Cableado">
+    <nombre>Kit de Cables XLR Profesional (10 u.)</nombre>
+    <marca>Mogami</marca>
+    <precio moneda="DOP">4200.00</precio>
+    <stock>35</stock>
+    <estado>Disponible</estado>
+    <descripcion>Set de diez cables XLR balanceados de 6 metros, blindaje reforzado contra ruido.</descripcion>
+    <imagen>img/cables-xlr.jpg</imagen>
+  </producto>
+
+  <producto id="P007" categoria="Iluminacion">
+    <nombre>Cabeza Móvil LED BeamPro 60W</nombre>
+    <marca>Chauvet</marca>
+    <precio moneda="DOP">15600.00</precio>
+    <stock>8</stock>
+    <estado>Disponible</estado>
+    <descripcion>Luz robótica LED de 60W con control DMX, ideal para tarima y discotecas móviles.</descripcion>
+    <imagen>img/led-beampro.jpg</imagen>
+  </producto>
+
+  <producto id="P008" categoria="Reparacion">
+    <nombre>Servicio de Reparación de Bocinas</nombre>
+    <marca>THE BÁRBARO MUSIC</marca>
+    <precio moneda="DOP">1500.00</precio>
+    <stock>99</stock>
+    <estado>Disponible</estado>
+    <descripcion>Diagnóstico y reparación de bocinas activas y pasivas, cambio de diafragmas y drivers.</descripcion>
+    <imagen>img/servicio-reparacion.jpg</imagen>
+  </producto>
+
+</catalogo>

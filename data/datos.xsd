@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <xs:element name="catalogo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="producto" type="ProductoType" maxOccurs="unbounded" minOccurs="6"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="ProductoType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="marca" type="xs:string"/>
+      <xs:element name="precio">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute name="moneda" type="xs:string" use="required"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="stock" type="xs:nonNegativeInteger"/>
+      <xs:element name="estado" type="EstadoType"/>
+      <xs:element name="descripcion" type="xs:string"/>
+      <xs:element name="imagen" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:ID" use="required"/>
+    <xs:attribute name="categoria" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:simpleType name="EstadoType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Disponible"/>
+      <xs:enumeration value="Últimas unidades"/>
+      <xs:enumeration value="Agotado"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+</xs:schema>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — THE BÁRBARO MUSIC</title>
+  <meta name="description" content="Solicita una cotización o agenda una reparación con THE BÁRBARO MUSIC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Work+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="index.html" class="brand">
+        <span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        THE BÁRBARO MUSIC
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú de navegación">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">Hablemos</span>
+          <h1>Cuéntanos qué necesitas</h1>
+          <p style="color: var(--slate-400); max-width: 46ch;">
+            Ya sea una cotización de equipos o una reparación urgente, escríbenos
+            y te respondemos en menos de 24 horas.
+          </p>
+          <address style="font-style: normal; color: var(--slate-400); font-family: var(--font-mono); font-size: var(--fs-small); margin-top: var(--space-md);">
+            Av. Enriquillo, Barahona, República Dominicana<br />
+            <a href="tel:+18095551234">(809) 555-1234</a><br />
+            <a href="mailto:info@barbaromusic.com">info@barbaromusic.com</a>
+          </address>
+        </div>
+
+        <form id="contact-form" class="form" novalidate>
+          <div class="form__group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Cristopher Peña" required minlength="3" />
+            <span class="field-error" id="error-nombre" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required />
+            <span class="field-error" id="error-email" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="telefono">Teléfono (opcional)</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="(809) 000-0000" />
+            <span class="field-error" id="error-telefono" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto" required>
+              <option value="">Selecciona una opción</option>
+              <option value="cotizacion">Cotización de equipos</option>
+              <option value="reparacion">Reparación técnica</option>
+              <option value="alquiler">Alquiler para eventos</option>
+              <option value="otro">Otro</option>
+            </select>
+            <span class="field-error" id="error-asunto" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group form__group--full">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos los detalles de tu solicitud…" required minlength="10"></textarea>
+            <span class="field-error" id="error-mensaje" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group form__group--full">
+            <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+          </div>
+
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2026 THE BÁRBARO MUSIC. Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact-validation.js"></script>
+</body>
+</html>

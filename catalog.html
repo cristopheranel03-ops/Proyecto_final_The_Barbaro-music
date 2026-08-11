@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo — THE BÁRBARO MUSIC</title>
+  <meta name="description" content="Catálogo dinámico de equipos de sonido, generado a partir de XML mediante XSLT." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Work+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="index.html" class="brand">
+        <span class="brand__mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        THE BÁRBARO MUSIC
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú de navegación">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Catálogo dinámico · XML + XSLT</span>
+        <h1>Inventario actualizado</h1>
+        <p style="max-width: 60ch; color: var(--slate-400);">
+          Esta sección se genera automáticamente: el navegador carga
+          <code>data/datos.xml</code>, lo transforma con <code>data/catalogo.xsl</code>
+          usando <code>XSLTProcessor</code>, y arma las tarjetas que ves abajo sin que
+          el HTML tenga los productos escritos a mano.
+        </p>
+
+        <!-- Aquí se inserta el resultado de la transformación XSLT -->
+        <div id="catalog-output" aria-live="polite" aria-busy="true">
+          <div class="grid">
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+            <div class="skeleton-row"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <span class="eyebrow">Existencias</span>
+        <h2>Tabla de inventario (accesible)</h2>
+        <p style="max-width: 60ch; color: var(--slate-400);">
+          Misma fuente de datos XML, presentada como tabla accesible con encabezados
+          asociados por fila y columna para lectores de pantalla.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Existencias por producto — THE BÁRBARO MUSIC</caption>
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Producto</th>
+                <th scope="col">Categoría</th>
+                <th scope="col">Stock</th>
+                <th scope="col">Estado</th>
+              </tr>
+            </thead>
+            <tbody id="stock-table-body">
+              <tr><td colspan="5">Cargando inventario…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2026 THE BÁRBARO MUSIC. Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
